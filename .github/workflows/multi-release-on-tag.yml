@@ -19,23 +19,23 @@ jobs:
         include:
           - os: windows-latest
             target: x86_64-pc-windows-msvc
-            artifact_name: mon-app.exe
-            asset_name: mon-app-windows-x86_64.exe
+            artifact_name: helloworld.exe
+            asset_name: helloworld-windows-x86_64.exe
 
           - os: ubuntu-latest
             target: x86_64-unknown-linux-gnu
-            artifact_name: mon-app
-            asset_name: mon-app-linux-x86_64
+            artifact_name: helloworld
+            asset_name: helloworld-linux-x86_64
 
           - os: macos-latest
             target: aarch64-apple-darwin
-            artifact_name: mon-app
-            asset_name: mon-app-macos-apple-silicon
+            artifact_name: helloworld
+            asset_name: helloworld-macos-apple-silicon
 
           - os: macos-13
             target: x86_64-apple-darwin
-            artifact_name: mon-app
-            asset_name: mon-app-macos-intel
+            artifact_name: helloworld
+            asset_name: helloworld-macos-intel
 
     steps:
       - name: Checkout
